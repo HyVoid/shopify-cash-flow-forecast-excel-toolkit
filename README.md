@@ -1,161 +1,154 @@
 # DTC Financial Control & 12-Week Cash Flow Forecasting Toolkit | Shopify Excel Template & Payout Reconciliation Model
-<img width="1920" height="790" alt="image" src="https://github.com/user-attachments/assets/2b140bc1-af18-4481-82c0-d626669f8fe2" />
 
+<img width="1920" height="790" alt="DTC Financial Control and 12-Week Cash Flow Forecasting Toolkit Dashboard" src="https://github.com/user-attachments/assets/2b140bc1-af18-4481-82c0-d626669f8fe2" />
 
 ![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
-![Platform](https://img.shields.io/badge/Platform-Browser%20Sandbox%20%2B%20Excel%20(.xlsx)-success.svg)
-![Tool](https://img.shields.io/badge/Category-Ecommerce%20Financial%20Modeling%20%26%20FP%26A-orange.svg)
+![Platform](https://img.shields.io/badge/Platform-Browser%20Trial%20%2B%20Excel%20(.xlsx)-success.svg)
+![Category](https://img.shields.io/badge/Category-Ecommerce%20Financial%20Modeling%20%26%20FP%26A-orange.svg)
 
-An all-in-one **ecommerce financial modeling** and **12-week rolling cash flow forecasting Excel template** engineered for **Shopify stores** and **direct-to-consumer (DTC) brands**. This toolkit transforms raw **Shopify payouts**, **bank clearing account reconciliations**, **inventory purchase orders (POs)**, **accounts payable (AP) invoices**, and **paid media ad spend (Meta/Google Ads)** into a unified **working capital and liquidity planning framework**. Built as a lightweight, zero-code **FP&A decision-support alternative** to six-figure enterprise **ERP systems** and static **QuickBooks/Xero accounting reports**.
+An operational **ecommerce financial modeling** and **12-week rolling cash flow forecasting Excel workbook** built for **Shopify stores** and **direct-to-consumer (DTC) brands**. This toolkit brings raw **Shopify payouts**, **bank clearing account reconciliations**, **inventory purchase orders (POs)**, **accounts payable (AP) invoices**, and **paid media ad spend (Meta/Google/TikTok Ads)** into a single **working capital and liquidity planning workflow**. It operates as a lightweight, spreadsheet-native **FP&A decision-support layer** sitting on top of your existing accounting software (QuickBooks Online, Xero) without the cost or overhead of an enterprise ERP.
 
-**No signup. No software installation. Free interactive testing in your browser.**
-
-Stress-test your store's operational data in the free browser sandbox instantly. For recurring monthly treasury management, custom parameter configuration, and 100% offline financial data privacy, download the fully unlocked Microsoft Excel workbook backed by a 30-day, no-questions-asked money-back guarantee.
-
-> 🌐 **Launch Interactive Web Sandbox (Zero Setup)**  
-> [Test Your Store Metrics in the Free Browser-Based DTC Cash Flow & Liquidity Simulator](https://hyvoid.github.io/shopify-cash-flow-forecast-excel-toolkit/)
+> **Try the workflow:** [Open the interactive browser trial](https://hyvoid.github.io/shopify-cash-flow-forecast-excel-toolkit/) — Explore a representative DTC cash flow and liquidity workflow in your browser with zero setup. This trial demonstrates the problem-solving process; it does not include the full reconciliation engine, multi-table CSV import workflow, or complete analysis capabilities of the Excel workbook.
 >
-> 📥 **Get the Full Offline Operating Model (.xlsx)**  
-> [Download the Reusable Shopify Financial Control & 12-Week Cash Flow Excel Template](https://www.theseusworkshop.com/l/iybjto?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=dtc-financial-control-cashflow)
+> **Use the Excel workbook:** [Get the Full Offline Excel Operating Model (.xlsx)](https://www.theseusworkshop.com/l/iybjto?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=dtc-financial-control-cashflow) — Download the unlocked Microsoft Excel workbook for recurring weekly and monthly treasury management, custom parameters, full 3-way payout reconciliation, and offline financial data control (backed by a 30-day money-back guarantee on the product page).
 
 ---
 
-## What It Helps You Track: Ecommerce Financial Pain Points vs. Automated Solutions
+## Browser Trial vs. Full Excel Workbook at a Glance
 
-Standard accounting software tracks historical accrual profitability, leaving growing brands blind to upcoming cash crunches. This financial control framework maps specific operational leaks directly to forward-looking treasury metrics:
+The interactive browser trial and the Microsoft Excel workbook are built around the same DTC working capital logic, but they serve different purposes. The browser trial provides a guided walkthrough to help you evaluate how the methodology exposes cash gaps, while the Excel workbook delivers the complete 11-tab operating model for repeatable, offline financial control across real store exports.
 
-| Ecommerce Financial Pain Point (Search Intent) | Underlying Working Capital Risk | Automated Toolkit Module & Tracked KPIs |
-| :--- | :--- | :--- |
-| **Blind Bank Balance Management:** Guessing actual **cash runway** based solely on today's static checking account balance. | Overcommitting cash to inventory or marketing right before payroll and supplier liabilities overlap. | **12-Week Rolling Cash Flow Forecast:** Calculates **Net Operational Liquidity** and **Safety Reserve Breaches** by staging future payables against expected inflows. |
-| **Unreconciled Shopify Payouts:** Gross sales in Shopify do not match net bank deposits due to gateway holds, refunds, and fees. | Hidden revenue leakage, unrecorded chargebacks, and month-end **clearing account** bookkeeping errors. | **3-Way Settlement Reconciliation Engine:** Tracks **Order-to-Payout Variance**, **In-Transit Gateway Funds**, and **Unmatched Settlement Exceptions**. |
-| **Duplicate Vendor Invoices & AP Errors:** Accidentally paying the same freight forwarder or manufacturer twice across billing cycles. | Direct working capital loss and distorted **Accounts Payable (AP) aging** schedules. | **AP Audit & Payment Verification Module:** Flags **Duplicate Invoice IDs**, **Overpayment Risks**, and **Pending Wire Approvals** before cash leaves the bank. |
-| **Inventory Stockout vs. Cash Crunch:** Paying 30% upfront deposits and 70% balances on **Purchase Orders (POs)** weeks before inventory converts to cash. | Inventory-induced insolvency during peak Q3/Q4 manufacturing ramps. | **Inventory PO Impact Simulator:** Stress-tests **Landed Cost Payment Terms (Net-30/60)** against your **Minimum Cash Reserve Threshold**. |
-| **Siloed Ad Spend & ROAS Reporting:** Media buyers scale daily Facebook/Google ad budgets disconnected from actual bank settlement timing. | High **Marketing Efficiency Ratio (MER)** on paper masking severe short-term credit card and cash burn. | **Integrated Ad Spend Liquidity Tracker:** Aligns **Weekly Customer Acquisition Cost (CAC) Outflows** with delayed **Payment Processor Inflows**. |
-
----
-
-## Quick Start Tutorial: How to Automate Your Shopify Cash Flow & Payout Analysis
-
-Turn fragmented CSV exports from your ecommerce tech stack into an executive-ready **FP&A financial dashboard** in four structured steps.
-
-### Step 1: Configure Baseline Working Capital Parameters (One-Time Setup)
-Open the **Parameters** worksheet to establish your company's treasury guardrails. Define your **Minimum Safety Cash Reserve**, **Reporting Currency**, **Foreign Exchange (FX) Rates**, default supplier payment terms, and **12-week rolling forecast horizon**. These global variables govern all downstream liquidity alerts.
-
-### Step 2: Import Raw Ecommerce, Bank & Accounting CSV Data
-Eliminate manual data entry and fragile copy-pasting. Export standard CSV transaction logs from your existing platforms and drop them into the structured Excel input tables:
-*   **Shopify Orders & Merchant Payout Exports** (Gross sales, refunds, gateway fees, net settlements)
-*   **Commercial Checking & Credit Card Statements** (CSV exports from Mercury, Chase, Relay, or Amex)
-*   **General Ledger & AP Invoices** (Exports from **QuickBooks Online**, **Xero**, or Bill.com)
-*   **Supplier Purchase Orders (POs)** (SKU production schedules, upfront deposits, balance due dates)
-*   **Performance Marketing Spend** (Daily/weekly ad spend from **Meta Ads Manager**, **Google Ads**, and **TikTok Ads**)
-
-### Step 3: Run Automated Reconciliation, AP Audit & Liquidity Stress Tests
-Navigate to the **Financial_Dashboard** and analytical tabs. Powered by native Excel Dynamic Arrays (`LET`, `MAP`, `LAMBDA`, `XLOOKUP`), the model automatically computes and flags:
-*   Unmatched payment gateway settlements and clearing variances
-*   Duplicate Accounts Payable (AP) invoice numbers and double-payment alerts
-*   Week-by-week rolling 12-week cash balances vs. safety reserve thresholds
-*   Pre-approval pass/fail grades for upcoming inventory purchase orders
-
-### Step 4: Lock In Your Monthly Treasury Routine (Download the Reusable Excel Model)
-Use the [Free Browser-Based DTC Cash Flow Simulator](https://hyvoid.github.io/shopify-cash-flow-forecast-excel-toolkit/) for an immediate diagnostic test of your current numbers. Once you validate how the model exposes hidden cash gaps, transition to the full spreadsheet for ongoing weekly and monthly financial control.
-
-👉 **CTA — Build Your Permanent Financial Operating System:**  
-**[Download the Unlocked Shopify Financial Control & Cash Flow Excel Template (.xlsx)](https://www.theseusworkshop.com/l/iybjto?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=dtc-financial-control-cashflow)** — Engineered for repeatable monthly workflows. Simply paste new CSV exports over the input tables each week; every reconciliation status, 12-week rolling chart, and inventory risk indicator refreshes automatically without rewriting a single formula.
+| Capability / Component | Browser Trial (GitHub Pages) | Full Excel Workbook (`.xlsx`) |
+|---|:---:|:---:|
+| **Best For** | Exploring the core liquidity logic and testing a representative workflow | Running recurring weekly/monthly Shopify treasury control on real store exports |
+| **Access & Terms** | Free interactive browser walkthrough; no signup required | One-time purchase via [Theseus Workshop](https://www.theseusworkshop.com/l/iybjto?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=dtc-financial-control-cashflow) |
+| **Offline Use & Data Control** | Browser-based session; intended for synthetic or illustrative testing | Runs 100% locally in Microsoft Excel with full offline file ownership |
+| **Save & Reuse Monthly Workflow** | Session-bound preview; not designed as a permanent treasury ledger | Reusable workbook: paste updated CSV exports weekly to refresh all outputs |
+| **12-Week Rolling Cash Flow Forecast** | Representative liquidity walkthrough | Full self-shifting 12-week direct-method forecast (`Cash_Flow_Forecast`) |
+| **3-Way Shopify Payout Reconciliation** | Simplified demonstration only | Full automated order-to-bank matching engine (`Reconciliation_Engine`) |
+| **AP Duplicate Invoice & Payment Audit** | — | Full automated duplicate invoice and overpayment flagging (`Payment_Review`) |
+| **Inventory PO Impact Simulator** | Illustrative stress-test preview | Full pre-approval PO deposit and balance stress testing (`Inventory_Impact_Simulator`) |
+| **Custom Treasury Parameters & FX** | Bounded demo inputs | Configurable safety cash reserve, FX rates, payment terms, and horizon (`Parameters`) |
+| **Executive Dashboard & Auditability** | Basic demonstration summary | Full unlocked `Financial_Dashboard` with transparent native Excel formulas |
 
 ---
 
-## Who This Is For: Target Ecommerce Roles & High-Impact Use Cases
+## What It Helps You Track
 
-This toolkit bridges the analytical gap between historical bookkeeping (QuickBooks/Xero) and heavy enterprise treasury software (NetSuite/Anaplan). It is purpose-built for specific decision-makers searching for actionable **ecommerce spreadsheet templates**:
+Standard accounting software tracks historical accrual profitability, which often leaves growing ecommerce brands blind to upcoming cash timing gaps. This toolkit maps common operational leaks directly to forward-looking working capital metrics and controls:
 
-*   **Ecommerce CFOs & Fractional CFO Advisory Firms:**  
-    *Use Case:* Delivering standardized **13-week / 12-week cash flow forecasting models** and monthly board reporting across multiple 7- and 8-figure Shopify Plus client accounts without building custom spreadsheets from scratch.
-*   **DTC Founders, CEOs & Shopify Store Owners:**  
-    *Use Case:* Using a lightweight **ecommerce financial dashboard template** to answer *"Can we afford this $150k inventory order and scale Meta ads simultaneously?"* without hiring a full-time FP&A analyst or paying six-figure ERP implementation fees.
-*   **Ecommerce Controllers, Bookkeepers & Accounting Managers:**  
-    *Use Case:* Replacing error-prone manual `VLOOKUP` sheets with an **automated Shopify payout reconciliation template** that matches order-level settlements against bank deposits and prevents duplicate vendor wire transfers.
-*   **Inventory Planners, Supply Chain & Operations Directors:**  
-    *Use Case:* Running an **inventory cash flow simulator** during Q3/Q4 peak season preparation to negotiate **Net-30 / Net-60 supplier payment terms** and split production batches so landed cost deposits never breach minimum cash reserves.
-*   **Growth Marketers, Media Buyers & Performance Agencies:**  
-    *Use Case:* Coordinating **paid social ad spend scaling** with real-world **cash conversion cycles (CCC)**, ensuring aggressive customer acquisition campaigns do not trigger short-term working capital freezes due to payment processor holdbacks.
-
-*Scope Note: This toolkit does **not** replace your statutory General Ledger (QuickBooks, Xero) or tax compliance software. It operates as an agile **FP&A decision-support layer** sitting on top of your existing accounting exports.*
+| Ecommerce Financial Pain Point | What the Workbook Handles | Decision or Control Supported |
+|---|---|---|
+| **Blind Bank Balance Management:** Estimating **cash runway** solely from today's static checking balance. | Stages upcoming PO payments, recurring OPEX, ad spend, and expected inflows across a rolling 12-week horizon. | Identifies exact **Net Operational Liquidity** and upcoming **Safety Cash Reserve breaches** weeks before cash runs tight. |
+| **Unreconciled Shopify Payouts:** Gross Shopify sales do not match net bank deposits due to gateway holds, refunds, chargebacks, and fees. | Runs a **3-way settlement reconciliation** linking Shopify orders, payment gateway payouts, and commercial bank transactions. | Isolates **Order-to-Payout Variances**, **In-Transit Gateway Funds**, and **Unmatched Settlement Exceptions** without manual line-by-line checking. |
+| **Duplicate Vendor Invoices & AP Errors:** Risk of paying the same supplier or freight forwarder twice across billing cycles. | Scans imported **Accounts Payable (AP)** entries for repeated invoice IDs and irregular payment amounts. | Flags **Duplicate Invoice IDs**, **Overpayment Risks**, and **Pending Wire Approvals** prior to cash disbursement. |
+| **Inventory Stockout vs. Cash Crunch:** Paying 30% upfront deposits and 70% balances on **Purchase Orders (POs)** weeks before inventory sells. | Evaluates proposed PO payment dates and landed cost terms against projected weekly cash reserves. | Provides a pre-approval pass/fail liquidity check to decide whether to split shipments or negotiate **Net-30/Net-60** terms. |
+| **Siloed Ad Spend & Settlement Lag:** Scaling Meta, Google, or TikTok ad budgets faster than payment processors settle bank deposits. | Aggregates daily/weekly paid media outflows alongside delayed payment processor settlement velocity. | Aligns **Customer Acquisition Cost (CAC) cash burn** with real bank liquidity so high ROAS does not trigger a short-term cash freeze. |
 
 ---
 
-## Real-World Ecommerce Scenarios: When to Deploy This Cash Flow Model
+## Quick Start Workflow
 
-Static profit-and-loss (P&L) statements fail during rapid operational inflection points. Deploy this toolkit when facing these high-stakes DTC scenarios:
+Move from fragmented platform exports to an executive-ready **ecommerce FP&A dashboard** in four structured steps using the Excel workbook.
 
-### Scenario 1: Peak Season (Q4 / Black Friday Cyber Monday) Inventory Financing
-You need to issue a $200,000 manufacturing Purchase Order in August with a 30% upfront deposit and 70% due upon Bill of Lading, long before BFCM revenue hits your bank account. Use the **Inventory Impact Simulator** to model exact weekly cash dips and test whether splitting the shipment or negotiating Net-45 terms prevents a Week 7 liquidity breach.
+1. **Configure Baseline Treasury Parameters (`Parameters`):**  
+   Set your company's guardrails once: **Minimum Safety Cash Reserve**, **Reporting Currency**, **Foreign Exchange (FX) Rates**, default supplier payment terms, and forecast settings. These global parameters govern all downstream liquidity alerts.
+2. **Import Raw Ecommerce, Bank & Accounting Exports:**  
+   Drop standard CSV exports from your operating stack into the five structured Excel input tables—eliminating manual typing and fragile copy-paste links:
+   - **Shopify Orders & Payouts** (`Shopify_Data`): Gross sales, refunds, gateway fees, and net settlements.
+   - **Bank & Card Statements** (`Bank_Transactions`): Commercial checking and credit card activity (e.g., Mercury, Chase, Relay, Amex).
+   - **AP & Accounting Entries** (`Accounting_Data`): Vendor bills and open invoices from QuickBooks Online, Xero, or Bill.com.
+   - **Inventory Purchase Orders** (`Inventory_Purchases`): Production schedules, deposit percentages, lead times, and balance due dates.
+   - **Paid Media Spend** (`Advertising_Spend`): Daily or weekly spend from Meta Ads, Google Ads, TikTok Ads, and agencies.
+3. **Review Automated Reconciliation, AP Audits & Liquidity Stress Tests:**  
+   Open the four analytical tabs (`Reconciliation_Engine`, `Payment_Review`, `Cash_Flow_Forecast`, and `Inventory_Impact_Simulator`). Native Excel Dynamic Array formulas automatically flag unmatched payouts, duplicate AP invoice numbers, weekly reserve breaches, and PO approval risks.
+4. **Act on the Executive Dashboard & Repeat Weekly (`Financial_Dashboard`):**  
+   Use the consolidated KPI summary and rolling 12-week cash curve to approve POs, adjust ad pacing, or negotiate vendor terms. For recurring monthly control, simply paste fresh CSV exports into the input tables—all reconciliations, status flags, and charts refresh automatically.
 
-### Scenario 2: Rapid Paid Acquisition Scaling & Payout Lag Management
-Your ROAS is profitable and you scale daily Meta and Google ad spend from $2,000/day to $6,000/day. However, ad platforms charge your credit card/bank swiftly while Shopify Payments, PayPal, and Buy Now Pay Later (BNPL) gateways hold or delay payouts by 3 to 7 business days. Use the **12-Week Cash Flow Forecast** to model the exact working capital bridge required to fund the settlement gap.
-
-### Scenario 3: Month-End Clearing Account Audit & Chargeback Recovery
-Your Shopify dashboard reports $500,000 in gross monthly sales, but your checking account only reflects $442,000 in net deposits. Instead of spending 15 hours manually cross-checking CSV rows, run the **3-Way Reconciliation Engine** to immediately isolate the exact orders affected by processor fees, pending refunds, reserve holdbacks, or missing bank settlements.
-
----
-
-## Workflow Comparison: Manual Spreadsheets & ERP Systems vs. Automated Toolkit
-
-| Core Ecommerce Finance Workflow | Traditional Manual Accounting (QuickBooks + Manual VLOOKUPs) | Enterprise ERP / Treasury Software (NetSuite, HighRadius) | This DTC Financial Control Excel Toolkit |
-| :--- | :--- | :--- | :--- |
-| **Shopify Order-to-Bank Payout Reconciliation** | Controllers manually export CSVs and build fragile `VLOOKUP` sheets that break when one payout spans multiple orders. | Requires expensive middleware connectors (e.g., Celigo/A2X) and complex clearing account rule configuration. | **Automated Dynamic Array Engine** (`UNIQUE`/`MAP`/`SUMIFS`) instantly isolates unmatched payouts and exact dollar variances. |
-| **Accounts Payable (AP) Duplicate Invoice Detection** | Bookkeepers rely on visual checks, discovering duplicate vendor wire transfers only after month-end bank reconciliation. | Enforced via rigid procurement approval hierarchies that slow down agile DTC supply chains. | **Real-Time AP Review Module** flags duplicate invoice IDs and suspicious payment amounts prior to cash disbursement. |
-| **12-Week Rolling Cash Flow Forecasting** | Built on static, manually updated spreadsheets that become obsolete the moment actual weekly spend deviates. | Requires dedicated FP&A administrators and weeks of onboarding to configure cash flow forecasting rules. | **Self-Shifting Rolling Timeline** (`SEQUENCE`/`TODAY`) automatically updates weekly liquidity projections from raw CSV pastes. |
-| **Inventory PO & Working Capital Stress Testing** | Operations teams approve factory POs based on today's bank balance, ignoring overlapping ad bills and payroll 6 weeks out. | Locked inside complex MRP modules disconnected from real-time marketing spend and gateway settlement delays. | **Interactive PO Impact Simulator** models deposit and balance dates against your configurable **Safety Cash Reserve**. |
-| **Implementation Time & Total Cost of Ownership** | $0 software cost, but consumes 20–40 hours/month of high-cost finance and controller labor. | $25,000 to $100,000+ annual licensing plus 3–6 months of consultant implementation. | **Instant browser testing** + a one-time, affordable **reusable Excel template** ready in under 15 minutes. |
+> **Using the Browser Trial vs. the Workbook:** You can explore Step 1 and a simplified version of Steps 3–4 interactively in the [Browser Trial](https://hyvoid.github.io/shopify-cash-flow-forecast-excel-toolkit/) using sample inputs. Full multi-source CSV importing (Step 2), complete 3-way order reconciliation, AP duplicate scanning, and repeatable offline weekly updates require the [Full Excel Workbook (.xlsx)](https://www.theseusworkshop.com/l/iybjto?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=dtc-financial-control-cashflow).
 
 ---
 
 ## The Business Logic & Methodology
 
-This toolkit is not a passive reporting template; it is engineered around four established **corporate finance and treasury methodologies** tailored to resolve the structural vulnerabilities of the direct-to-consumer (DTC) business model.
+### The Industry Logic Behind DTC Working Capital (and 3 Costly Blind Spots)
 
-### 1. Resolving the Inverted Cash Conversion Cycle (CCC)
-In retail ecommerce, the **Cash Conversion Cycle (CCC = DIO + DSO - DPO)** is structurally inverted during growth phases. Brands disburse cash upfront for inventory deposits (**Days Inventory Outstanding**) and daily performance marketing, while waiting days or weeks for payment processors (Stripe, Shopify Payments, PayPal, Affirm) to settle funds (**Days Sales Outstanding**). Traditional **accrual-basis accounting (GAAP)** records revenue at checkout, masking severe cash timing deficits. This toolkit enforces **cash-basis treasury visibility**, shifting executive decisions from theoretical P&L profit to survival-critical **working capital liquidity**.
+> **Operational Principle:** In direct-to-consumer ecommerce, profitable P&L statements and healthy bank balances today do not protect against insolvency six weeks from now—because growth structurally inverts the **Cash Conversion Cycle** ($\text{CCC} = \text{DIO} + \text{DSO} - \text{DPO}$).
 
-### 2. Deterministic 3-Way Merchant Settlement Reconciliation
-*   **The Method:** Adapts enterprise **3-way matching principles** to ecommerce revenue recognition by cross-referencing three independent data ledgers: **Order Origination** (Shopify Gross/Net Sales), **Clearing Transit** (Payment Gateway Payout Reports), and **Final Settlement** (Commercial Bank Statements).
-*   **The Business Problem Solved:** Eliminates silent revenue leakage and clearing account bloat. By mathematically isolating transaction-level variances, finance teams immediately detect processor reserve holdbacks, unrecorded chargebacks, FX conversion losses, and failed bank transfers without auditing thousands of matched rows.
+Most growing Shopify brands rely on four disconnected systems: **accounting software** (QuickBooks/Xero) explains historical accrual profit, **Shopify Analytics** tracks gross sales, **bank portals** show a static cash snapshot, and **ad managers** report attributed spend. None of them independently calculate whether today's inventory and marketing commitments will collide in the same cash week next month. That disconnect creates three recurring blind spots:
 
-### 3. Rolling 12-Week Direct-Method Cash Flow Forecasting
-*   **The Method:** Implements the **Direct Method of Cash Flow Forecasting** across a dynamic, self-advancing **12-week rolling horizon** (the institutional standard for turnaround management and fractional CFO treasury control). Instead of top-down percentage estimates, it aggregates bottom-up operational commitments: scheduled PO deposits, recurring payroll/OPEX, historical settlement velocity, and active weekly ad burn.
-*   **The Business Problem Solved:** Eradicates the "profitable bankruptcy" trap. It answers the single most critical operational question six to eight weeks in advance: *"Will overlapping supplier balances and marketing bills push our bank balance below our minimum operating reserve in Week 7?"*
+1. **The Static Bank Balance Illusion**
+   - **What happens in practice:** A brand with `$420,000` in checking approves a `$180,000` inventory Purchase Order, assuming `$240,000` remains safely available.
+   - **Why the common approach fails:** Static checking balances ignore already-committed future outflows (supplier balance payments, credit card ad billing, payroll) and gateway settlement lags.
+   - **The consequence:** Three weeks later, overlapping payables and a 4-day payout lag drop cash to `$82,000`, breaching a `$100,000` operating reserve right before payroll.
+   - **How this workbook addresses it:** The `Inventory_Impact_Simulator` tests every proposed PO against both its **Prepayment Deposit Date** and **Final Balance Settlement Date** relative to your configurable `Safety_Cash_Reserve` before cash is committed.
 
-### 4. Constraint-Based Inventory & Working Capital Optimization
-*   **The Method:** Uses **scenario-based liquidity stress testing** (inspired by **Theory of Constraints** financial modeling). Every proposed inventory Purchase Order is evaluated against two temporal cash gates—the **Prepayment Deposit Date** and the **Final Balance Settlement Date**—benchmarked against a hard **Safety Cash Reserve Floor**.
-*   **The Business Problem Solved:** Transforms procurement from a binary *"buy vs. freeze"* conflict into a structured negotiation lever. Supply chain and finance leaders can mathematically determine whether extending supplier terms to **Net-30**, splitting production into two staggered batches, or deferring a PO by 14 days preserves 100% of revenue velocity while eliminating insolvency risk.
+2. **The Gross-to-Bank Settlement Gap**
+   - **What happens in practice:** Shopify reports `$500,000` to `$615,000` in monthly sales, while bank deposits reflect tens of thousands less—and teams treat reported orders as collected cash.
+   - **Why the common approach fails:** One merchant payout frequently bundles dozens of orders, a single order may split across partial settlements, and refunds, chargebacks, FX fees, or processor reserve holdbacks distort clearing balances.
+   - **The consequence:** Silent revenue leakage, unrecovered chargebacks, and month-end clearing account bloat that takes 15+ hours to untangle manually.
+   - **How this workbook addresses it:** The `Reconciliation_Engine` applies deterministic **3-way matching** across order origination, clearing transit, and final bank deposits—isolating exact dollar variances and unmatched order references automatically.
+
+3. **Monthly Budgets Masking Weekly Cash Troughs**
+   - **What happens in practice:** A brand generating `$520,000/month` builds a monthly budget showing a comfortable quarter-end cash balance of `$299,400`, then scales ad spend (`$34,000/week`) alongside a `$210,000` PO (30% deposit / 70% balance).
+   - **Why the common approach fails:** Monthly aggregation averages out intra-month timing collisions, hiding short-duration working capital troughs caused by lump-sum supplier balances and immediate ad billing.
+   - **The consequence:** Even in a profitable quarter, the business hits a severe temporary dip—such as dropping to `$95,800` in Week 7 (below a `$100,000` safety floor)—forcing emergency credit lines or paused ads.
+   - **How this workbook addresses it:** The `Cash_Flow_Forecast` uses the **Direct Method** across a **self-shifting 12-week rolling horizon**, aggregating bottom-up commitments weekly so management can delay a shipment, split a PO into two batches, or negotiate Net-30 terms weeks in advance.
+
+### Why Understanding Cash Timing Is Easy — But Applying It Yourself Breaks Down
+
+Understanding that *"inflows and outflows must align weekly"* is straightforward. Maintaining that alignment reliably in a DIY spreadsheet breaks down once operational volume grows and multiple variables interact:
+
+| Interacting Factor | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
+|---|---|---|
+| **Multi-Order Payout Bundling** | Manual `VLOOKUP` sheets break when one bank deposit covers multiple Shopify orders or partial refunds span settlement periods. | Uses dynamic array indexing (`UNIQUE`, `FILTER`, `MAP`, `SUMIFS`) in `Reconciliation_Engine` to aggregate bank references against order totals automatically. |
+| **Rolling Forecast Horizon Drift** | Static monthly or weekly tabs require manually shifting columns and rewriting date ranges every week, introducing broken cell references. | Generates an automatically advancing 12-week timeline (`=TODAY()+SEQUENCE(1,12,0,7)`) linked directly to structured Excel Tables. |
+| **Split PO Payment Milestones** | Tracking 30% upfront deposits and 70% balance payments across overlapping SKU orders gets buried in separate supplier emails or static tabs. | Models both deposit and final balance settlement dates dynamically inside `Inventory_Impact_Simulator` against the weekly safety reserve. |
+| **High-Frequency Paid Media Outflows** | Daily ad spend across Meta, Google, and TikTok changes rapidly and is rarely reconciled into weekly treasury projections. | Buckets daily `Advertising_Spend` logs automatically into each rolling 7-day forecast window via `MAP` and `SUMIFS`. |
+| **Duplicate AP Invoices Across Cycles** | Visual spot-checks miss repeated freight forwarder or factory invoice numbers until after bank reconciliation. | Runs automated `COUNTIF` duplicate detection and amount validation in `Payment_Review` before wire approvals. |
+| **Growing Transaction Row Counts** | Adding thousands of new order or bank rows forces manual formula dragging, leaving uncalculated rows and silent reporting omissions. | Separates raw CSV inputs into structured Excel Tables; dynamic array formulas spill and expand automatically without dragging cells. |
+
+### Everyday DIY Spreadsheets & Disconnected Tools vs. This Workbook
+
+| Real-World Challenge | Common DIY / Disconnected Approach | How This Workbook Handles It |
+|---|---|---|
+| **Reconciling Shopify Sales to Bank Deposits** | Export CSVs from Shopify and the bank, build ad-hoc `VLOOKUP` or PivotTable sheets each month, and manually hunt for missing sums. | Centralizes exports in structured input tables and automatically classifies every order as `Matched`, `Minor Difference`, or `Variance` in `Reconciliation_Engine`. |
+| **Auditing Vendor Bills Before Payment** | Rely on bookkeeper memory or manual invoice sorting in email/accounting software, catching double payments only after cash leaves. | Scans `Accounting_Data` automatically in `Payment_Review` to flag duplicate invoice IDs and suspicious payment amounts prior to disbursement. |
+| **Maintaining a Rolling 12-Week Cash Forecast** | Manually update a static cash spreadsheet once a month—leaving it outdated the moment ad budgets or PO dates shift. | Refreshes a rolling 12-week direct-method cash curve automatically when fresh CSVs are pasted, highlighting reserve breaches immediately. |
+| **Approving Large Inventory Purchase Orders** | Check today's bank balance and approve factory POs on intuition, overlooking overlapping payroll and ad bills 6 weeks later. | Stress-tests proposed POs in `Inventory_Impact_Simulator` so teams can evaluate Net-30 terms or staggered shipments before signing. |
+| **Executive Visibility Without ERP Overhead** | Spend 20+ hours/month reconciling disconnected spreadsheets—or commit to expensive ERP middleware and months of implementation. | Delivers a transparent, reusable 3-layer Excel model (Inputs → Calculation Engines → Dashboard) ready to configure in minutes. |
 
 ---
 
-## The Origin: Why I Built This Financial Operating System
+## Who This Is For & Supported Scenarios
 
-Many growing Shopify brands believe they have financial visibility because they own accounting software, bank accounts, and sales dashboards. In practice, each system answers an isolated question:
+### Target Ecommerce Roles
 
-*   **Accounting Software (QuickBooks/Xero)** explains what already happened (*historical accrual record*).
-*   **Shopify Analytics** explains what customers ordered (*gross merchandise value*).
-*   **Bank Portals** show where cash sits today (*static snapshot*).
-*   **Ad Managers (Meta/Google)** explain where budget was spent (*attributed acquisition cost*).
+- **Ecommerce CFOs & Fractional CFO Advisors:** Standardize 12-week rolling cash flow forecasting and monthly treasury reviews across multiple 7- and 8-figure Shopify client accounts without rebuilding models from scratch.
+- **DTC Founders, CEOs & Shopify Store Owners:** Answer *"Can we fund this `$150k` inventory PO and scale Meta ads simultaneously?"* without hiring a full-time FP&A analyst or implementing enterprise ERP software.
+- **Ecommerce Controllers, Bookkeepers & Accounting Managers:** Replace fragile manual `VLOOKUP` reconciliation sheets with structured 3-way payout matching and pre-disbursement AP duplicate checks.
+- **Inventory Planners & Supply Chain Directors:** Model Q3/Q4 manufacturing deposits and balance dates to negotiate Net-30/Net-60 supplier terms or split production batches without triggering liquidity crunches.
+- **Growth Marketers & Performance Agencies:** Coordinate aggressive paid acquisition scaling with actual payment gateway settlement timing so high-ROAS campaigns do not freeze operating cash.
 
-None of them independently calculate whether today's purchasing and marketing decisions will trigger a working capital crisis six weeks from now. Inventory is ordered because sales look strong; ad budgets scale because ROAS looks healthy; vendor invoices are paid because today's checking balance looks high—until settlement delays, PO balances, and ad bills collide in the same week.
+### Supported Real-World Scenarios
 
-**Before Deploying This Toolkit:**  
-A Shopify brand generating $480,000/month in revenue approves a $150,000 inventory PO based on a healthy bank balance. Three weeks later, credit card ad billing, supplier deposits, and delayed Shopify payouts overlap, dropping cash below payroll requirements.
+- **Peak Season (Q4 / BFCM) Inventory Financing:** Issuing a `$200,000` manufacturing PO in August (30% deposit / 70% due on Bill of Lading) months before Black Friday inflows hit the bank—testing whether splitting shipments or extending vendor terms avoids a Week 7 reserve breach.
+- **Rapid Paid Acquisition Scaling & Payout Lag:** Scaling Meta and Google ad spend from `$2,000/day` to `$6,000/day` where ad networks bill rapidly while Shopify Payments, PayPal, or BNPL providers settle over 3–7 business days—sizing the exact working capital bridge required.
+- **Month-End Clearing Account Audit & Chargeback Recovery:** Reconciling `$500,000` in gross Shopify revenue against `$442,000` in net checking deposits to isolate exact orders impacted by gateway fees, pending refunds, reserve holdbacks, or missing transfers.
 
-**After Deploying This Toolkit:**  
-The same $150,000 PO is entered into the **Inventory Impact Simulator** prior to approval. The model flags that Week 7 ending cash will breach the configured safety reserve. Management delays half the shipment by two weeks and negotiates Net-30 terms with the factory. Revenue targets are met; cash crunch risk is neutralized.
+### Scope & Boundaries
+
+- **What this toolkit does:** Functions as an agile **cash-basis FP&A, reconciliation, and treasury decision-support layer** operating on top of exports from Shopify, your bank, ad platforms, and accounting software.
+- **What this toolkit does not replace:** It does **not** replace your statutory General Ledger (QuickBooks Online, Xero), payroll processing system, or tax compliance filing software. For store-level accrual P&L and SKU-level COGS reconstruction, see the companion tools listed below.
 
 ---
 
-## Workbook Architecture & Technical Reference
+## Technical Details
 
-The Excel workbook follows a strict **three-layer financial modeling standard** separating **Raw Data Inputs**, **Dynamic Array Calculation Engines**, and **Executive Presentation**. Every worksheet has a single analytical responsibility to prevent formula corruption and ensure auditability.
+The Excel workbook follows a three-layer financial modeling architecture—strictly separating **Raw Data Inputs**, **Dynamic Array Calculation Engines**, and **Executive Presentation**—so every worksheet has a single analytical role and raw CSV pastes never overwrite calculation formulas.
 
 | Worksheet Name | Core Functional Purpose | Architecture Layer |
-| :--- | :--- | :--- |
+|---|---|---|
 | `Parameters` | Global treasury settings, safety reserve thresholds, FX rates, and forecast horizon | **Input & Configuration** |
 | `Shopify_Data` | Raw CSV import table for Shopify orders, refunds, gateway fees, and payouts | **Data Input** |
 | `Bank_Transactions` | Commercial checking and payment processor statement imports | **Data Input** |
@@ -169,12 +162,9 @@ The Excel workbook follows a strict **three-layer financial modeling standard** 
 | `Financial_Dashboard` | Executive CEO/CFO KPI summary, exception alerts, and liquidity charts | **Executive Presentation** |
 
 <details>
-<summary><strong>Click to Expand: Data Flow Diagrams, Three Finance Traps & Excel Dynamic Array Formulas (LET / LAMBDA / MAP / XLOOKUP)</strong></summary>
+<summary><strong>Expand Technical Reference: Data Flow Architecture, Worked 12-Week Walkthrough, Dynamic Array Formulas & Validation Rules</strong></summary>
 
----
-
-<details>
-<summary><strong>System Data Flow & Validation Architecture</strong></summary>
+### System Data Flow & Validation Architecture
 
 ```text
             ┌────────────────────────────┐
@@ -203,133 +193,106 @@ The Excel workbook follows a strict **three-layer financial modeling standard** 
           └───────────────────────────┘
 ```
 
-The workbook intentionally blocks direct reporting from raw CSV inputs. Every KPI on the `Financial_Dashboard` originates from validated analytical sheets powered by structured **Excel Tables**—meaning as your row count grows from 100 to 50,000 transactions, dynamic array formulas spill and expand automatically without dragging or copying cells.
+The workbook blocks direct dashboard reporting from raw CSV inputs. Every KPI on `Financial_Dashboard` originates from validated analytical sheets powered by structured Excel Tables and Dynamic Arrays (`LET`, `MAP`, `LAMBDA`, `XLOOKUP`, `UNIQUE`, `FILTER`, `SEQUENCE`), requiring Microsoft Excel (Microsoft 365 / Excel 2021+ with Dynamic Array support).
 
-</details>
+*Browser Trial Note:* The GitHub Pages trial (`https://hyvoid.github.io/shopify-cash-flow-forecast-excel-toolkit/`) is an independent client-side web demonstration that illustrates selected cash flow and liquidity concepts. It does not implement the full 11-sheet Excel calculation engine, multi-table CSV reconciliation, or AP audit modules.
 
 ---
 
-<details>
-<summary><strong>Three Traps That Catch Experienced Ecommerce Finance Teams</strong></summary>
+### Illustrative 12-Week Cash Trough Walkthrough
 
-<details>
-<summary><strong>Trap 1 — Assuming Today's Bank Balance Represents Available Working Capital</strong></summary>
-
-*   **The Flawed Decision:** Approving a $180,000 inventory order because the checking account currently holds $420,000 (`$420k - $180k = $240k remaining`).
-*   **Why It Fails:** Cash timing matters more than static balances. Three weeks later, supplier balance payments, ad invoices, payroll, and a 4-day Shopify settlement delay collide in Week 7, dropping actual cash to **$82,000** (breaching the **$100,000 Safety Reserve**).
-*   **Model Solution:** Evaluates projected liquidity at both the upfront deposit week and final payment week before money is committed:
-
-```excel
-=LET(
-min_cash,
-XLOOKUP(
-"Safety_Cash_Reserve",
-Parameters[Param_Name],
-Parameters[Param_Value],
-50000
-),
-...
-)
-```
-
-</details>
-
-<details>
-<summary><strong>Trap 2 — Treating Every Completed Shopify Order as Collected Cash</strong></summary>
-
-* **The Flawed Decision:** Assuming $615,000 in reported Shopify sales equals $615,000 in bank deposits.
-* **Why It Fails:** One payout may bundle multiple orders; one order may split across partial settlements; chargebacks and gateway reserves create silent variances.
-* **Model Solution:** Constructs a unique order index and dynamically maps net Shopify expected payments against aggregated bank reference inflows:
-
-```excel
-=UNIQUE(
-FILTER(
-Shopify_Data[Order ID],
-Shopify_Data[Order ID]<>""))
-
-```
-
-```excel
-=MAP(
-A2#,
-LAMBDA(order_id,
-SUMIFS(
-Bank_Transactions[Amount],
-Bank_Transactions[Reference ID],
-order_id
-)))
-
-```
-
-</details>
-
-<details>
-<summary><strong>Trap 3 — Relying on Static Monthly Budgets During High-Velocity Scaling</strong></summary>
-
-* **Walkthrough Case ($520,000/mo Shopify Brand):** With $468,000 in opening cash, a $210,000 PO (30% deposit / 70% balance), and $34,000/week in ad spend, static monthly budgets show a profitable quarter ending at **$299,400**. However, the **12-Week Rolling Forecast** exposes a temporary Week 7 trough of **$95,800** (below the $100,000 safety floor). By delaying the supplier balance payment by 14 days or splitting the PO into two batches, the brand preserves full operational continuity.
+**Example Scenario (`$520,000/mo` Shopify brand):** Opening cash of `$468,000`, a `$210,000` PO (30% deposit / 70% balance), `$34,000/week` in ad spend, and a `$100,000` configured safety reserve. While the quarter ends cleanly at `$299,400`, weekly staging exposes an intra-quarter Week 7 reserve breach:
 
 | Week | Opening Cash | Cash In | Cash Out | Ending Cash | Reserve Status |
-| --- | --- | --- | --- | --- | --- |
-| Week 1 | $468,000 | $92,400 | $97,600 | $462,800 | Safe |
-| Week 3 | $459,200 | $86,700 | $158,500 | $387,400 | Safe |
-| Week 6 | $310,300 | $84,900 | $176,200 | $219,000 | Safe |
-| **Week 7** | **$219,000** | **$73,600** | **$196,800** | **$95,800** | **BREACH (Below $100k)** |
-| Week 8 | $95,800 | $168,700 | $118,500 | $146,000 | Recovered |
-| Week 12 | $264,600 | $170,500 | $135,700 | $299,400 | Safe |
-
-</details>
-
-</details>
+|---|---:|---:|---:|---:|---|
+| Week 1 | `$468,000` | `$92,400` | `$97,600` | `$462,800` | Safe |
+| Week 3 | `$459,200` | `$86,700` | `$158,500` | `$387,400` | Safe |
+| Week 6 | `$310,300` | `$84,900` | `$176,200` | `$219,000` | Safe |
+| **Week 7** | **`$219,000`** | **`$73,600`** | **`$196,800`** | **`$95,800`** | **BREACH (Below `$100k`)** |
+| Week 8 | `$95,800` | `$168,700` | `$118,500` | `$146,000` | Recovered |
+| Week 12 | `$264,600` | `$170,500` | `$135,700` | `$299,400` | Safe |
 
 ---
 
-<details>
-<summary><strong>Core Formula Reference & Input Validation Rules</strong></summary>
+### Core Excel Formula Reference
 
-<details>
-<summary><strong>Core Formula Reference</strong></summary>
+- **Rolling 12-Week Timeline Generator:**
+  ```excel
+  =TODAY()+SEQUENCE(1,12,0,7)
+  ```
 
-* **Rolling 12-Week Timeline Generator:** `=TODAY()+SEQUENCE(1,12,0,7)`
+- **Dynamic Safety Reserve Lookup (`LET` + `XLOOKUP`):**
+  ```excel
+  =LET(
+    min_cash,
+    XLOOKUP(
+      "Safety_Cash_Reserve",
+      Parameters[Param_Name],
+      Parameters[Param_Value],
+      50000
+    ),
+    ...
+  )
+  ```
 
-* **Dynamic Weekly Ad Spend Aggregation:**
+- **Unique Order Index & Bank Settlement Mapping (`UNIQUE` + `FILTER` + `MAP` + `LAMBDA`):**
+  ```excel
+  =UNIQUE(
+    FILTER(
+      Shopify_Data[Order ID],
+      Shopify_Data[Order ID]<>""
+    )
+  )
+  ```
+  ```excel
+  =MAP(
+    A2#,
+    LAMBDA(order_id,
+      SUMIFS(
+        Bank_Transactions[Amount],
+        Bank_Transactions[Reference ID],
+        order_id
+      )
+    )
+  )
+  ```
 
-```excel
-=MAP(
-C1#,
-LAMBDA(
-week_start,
-SUMIFS(
-Advertising_Spend[Cost],
-Advertising_Spend[Date],
-">="&week_start,
-Advertising_Spend[Date],
-"<"&week_start+7)))
+- **Dynamic Weekly Ad Spend Aggregation:**
+  ```excel
+  =MAP(
+    C1#,
+    LAMBDA(week_start,
+      SUMIFS(
+        Advertising_Spend[Cost],
+        Advertising_Spend[Date],
+        ">="&week_start,
+        Advertising_Spend[Date],
+        "<"&week_start+7
+      )
+    )
+  )
+  ```
 
-```
+- **Automated Reconciliation Variance Classifier:**
+  ```excel
+  =MAP(
+    D2#,
+    LAMBDA(diff,
+      IFS(
+        diff=0, "Matched",
+        ABS(diff)<0.05, "Minor Difference",
+        TRUE, "Variance"
+      )
+    )
+  )
+  ```
 
-* **Automated Reconciliation Variance Classifier:**
+---
 
-```excel
-=MAP(
-D2#,
-LAMBDA(diff,
-IFS(
-diff=0,
-"Matched",
-ABS(diff)<0.05,
-"Minor Difference",
-TRUE,
-"Variance")))
-
-```
-
-</details>
-
-<details>
-<summary><strong>Input Validation Rules</strong></summary>
+### Input Validation & Error Handling Rules
 
 | Input Field | Built-In Validation Rule | System Error Handling Behavior |
-| --- | --- | --- |
+|---|---|---|
 | `Order ID` | Non-blank string | Excluded from dynamic reconciliation index |
 | `Invoice Number` | `COUNTIF` duplicate check | Triggers immediate AP duplicate payment warning |
 | `Payment Amount` | Strict numeric validation | Non-numeric records bypassed until corrected |
@@ -339,75 +302,58 @@ TRUE,
 
 </details>
 
-</details>
+---
 
-</details>
+## Questions, Feedback & Ongoing Product Updates
 
+This toolkit is maintained and improved through practical use and user feedback. If you use the model or explore the browser trial, you can ask questions, suggest workflow improvements, report calculation bugs, or follow product updates through the links below:
+
+- **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit/issues/new/choose) *(include the workbook/tool version, affected workflow area, expected vs. actual result, and reproducible steps)*
+- **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+
+*Privacy & Data Handling Notice: Share synthetic or adequately de-identified examples only when opening issues or discussions. Do not publish raw workbooks, Shopify exports, bank statements, account numbers, payout references, customer details, supplier invoices, payment credentials, payroll records, or confidential cash forecasts. For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone—check the current implementation before testing with real business data, and use synthetic data when uncertain.*
 
 ---
 
-## About the Creator & More Operational Decision-Support Toolkits
+## About Theseus Workshop
 
-I build lightweight **Microsoft Excel financial models** and browser-based **operational decision-support toolkits** for high-velocity business environments where fragmented software makes reliable capital allocation difficult. Every framework answers one foundational question:
+**Practical industry frameworks, simplified into everyday Excel tools.**
 
-> *"What cross-functional data needs to exist in one centralized model before the next high-stakes financial decision can be made confidently?"*
+Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
 
-### Explore Other Financial & Operational Models in This Series:
+- **Get this tool:** [Theseus Workshop Product Page](https://www.theseusworkshop.com/l/iybjto?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=dtc-financial-control-cashflow)
+- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
 
-* **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Why is cash always tight? — Forecast future liquidity under changing operational and financial assumptions.
-* **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Which trade flows are actually profitable after currency effects? — Measure multi-currency trade profitability across cross-border operations.
-* **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — What financing structure is supportable under different borrower and collateral scenarios? — Compare lending scenarios using risk-adjusted financing assumptions.
-* **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — Where is personal and business cash being mixed or misallocated? — Separate personal and business cash flows into independently tracked budget tracks.
-* **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Does this real estate acquisition still create equity value after renovation and operating assumptions? — Evaluate multifamily acquisition returns under renovation financing and operating scenarios.
-* **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — What is a property worth under different valuation methods? — Calculate property value across multiple valuation methods with tax and capital expenditure modeling.
-* **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — Are shared costs being allocated fairly across entities or are some assets overburdened while others escape their true cost exposure? — Distribute supplier invoices across multiple legal entities and operating assets using configurable allocation methodologies.
-* **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — What is each participant actually owed based on their entry timing and current pool value? — Track investment pool ownership continuously using NAV-based unit accounting.
-* **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — Has enough meaningful information changed to justify a pricing adjustment? — Govern pricing recommendations through configurable guard rails that prevent unnecessary revenue volatility.
-* **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — What actually changed in the business this period and which products or keywords drove the change? — Transform Amazon Seller Central SQP and Sellerboard exports into standardized executive business reviews.
-* **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — Which products are actually profitable after all manufacturing costs are allocated and which are destroying margin? — Allocate factory labor utilities overhead and material costs to every SKU for true unit manufacturing economics.
-* **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Which orders are actually profitable after all hidden costs and where is money leaking across channels and currencies? — Reconstruct true order-level profitability by reconciling sales payouts shipping costs payment fees and marketplace commissions across multi-channel e-commerce operations.
-* **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Which contractor projects and customers are actually profitable after all job costs? — Connect lead estimation, job execution, and actual cost tracking into a unified contractor profitability framework.
-* **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — Is the shop genuinely profitable after all ingredient, labor, and operating costs? — Connect recipe costing, sales, inventory consumption, and operating expenses into a unified profitability and cash flow framework.
-* **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — Which freight bookings are actually profitable after all costs, fees, and currency conversion? — Measure booking-level freight profitability by reconciling revenue, COGS, bank fees, and container costs across mixed-currency transactions.
-* **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — Which containers and customers are actually profitable across customs and fleet operations? — Consolidate customs clearance and fleet execution data into a single container-level profitability view.
-* **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — What is actually owed today after years of transfers and accrued interest? — Reconcile long-term fund transfers and interest accruals into a current outstanding balance.
-* **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — What will our financial statements look like under different operating and financing scenarios? — Forecast integrated financial statements by linking revenue, expenses, working capital, and debt into a unified model.
-* **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — How much of each building's reported margin is actually generated by that building versus by the way corporate costs were allocated? — Allocate shared expenses across operating units while preserving source transactions and reconciling unit-level results to company totals.
-* **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — At what maximum land acquisition price does this development project become a bankable investment? — Evaluate residential development opportunities by screening land comparables, estimating construction costs, and calculating profit-on-cost thresholds.
-* **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — Will this construction project actually hit its target margin once site logistics, waste factors, and trade rate changes are accounted for? — Separate physical building quantities from volatile trade rates and site preliminaries to cascade commercial markups across tender budgets and client quotations.
-* **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Which wholesale prices and customer segments actually preserve margin once freight, duties, payment terms, and FX are fully costed? — Calculate SKU-level landed costs, cost-to-serve, and pocket-margin price waterfalls to simulate cross-border wholesale profitability.
-* **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — What should we charge for a custom label order at each quantity tier to stay competitive and profitable? — Calculate parametric label pricing by modeling substrate square-inch costs, setup charges, and quantity-tier discount breaks against competitor benchmarks.
-* **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — What is the true net margin on each SKU once actual landed costs and retailer deductions are accounted for? — Reconcile PO-estimated landed costs against actual freight, duty, FX, and drayage charges while auditing retailer remittance deductions to expose SKU-level net margin.
-* **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — Can we make this week's hiring, marketing, and vendor commitments without running out of cash before the books close? — Track weekly cash burn pacing, MRR/ARR waterfall variance, retention metrics, and payroll costs against budget before month-end close.
-* **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — Will our growth plan run out of cash before cohort monetization catches up? — Forecast multi-year cash burn, runway, unit economics, and fundraising dilution from bottom-up cohort and headcount assumptions.
-* **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Is each Shopify storefront actually profitable once true SKU-level costs, shared expenses, and bank charges are reconciled? — Reconcile multi-store Shopify sales exports against SKU-level COGS, allocated multi-currency OPEX, and bank statements to produce a trustworthy monthly P&L.
-* **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — Which tour bookings actually generate net profit and positive cash flow after supplier costs and B2B collections? — Calculate per-booking tour job costs, gross margins, AR/AP settlement, and operating cash flow across multiple currencies.
+### Companion Tools
 
-Browse the full library of commercial-grade spreadsheets, interactive web simulators, and implementation guides at **[Theseus Workshop — Operational Financial Modeling & Decision-Support Excel Toolkits](https://www.theseusworkshop.com/)**.
+Explore related Theseus Workshop models that address adjacent stages of ecommerce profitability, landed cost, and cash planning:
+
+- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Reconcile multi-store Shopify sales exports against SKU-level COGS, allocated multi-currency OPEX, and bank statements for a trustworthy monthly P&L.
+- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Reconstruct true order-level profitability by reconciling sales, payouts, shipping costs, payment fees, and marketplace commissions across multi-channel ecommerce operations.
+- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — Reconcile PO-estimated landed costs against actual freight, duty, FX, and drayage charges while auditing retailer remittance deductions for wholesale and omnichannel expansion.
+- **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — Transform Amazon Seller Central SQP and Sellerboard exports into standardized executive weekly business reviews for multi-channel DTC brands.
+- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Forecast rolling operational liquidity under changing business and financing assumptions outside of Shopify-specific payout workflows.
 
 ---
-
-## Questions, Feedback & Product Updates
-
-This repository is part of the Theseus Workshop collection of lightweight, reusable business decision-support tools. Feedback is welcome on practical usage questions, workflow gaps, reproducible calculation problems, and improvement ideas.
-
-- **Questions and usage help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Ideas and workflow suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Product updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Technical bugs:** Use the **Report a bug** issue form in this repository. Include the tool / workbook version, affected workflow area, expected vs. actual result, and reproducible steps.
-
-## Privacy & Data Handling Notice
-
-Please use synthetic or adequately de-identified examples when reporting issues. Do not publish raw workbooks, source exports, credentials, personal information, or confidential commercial records in public GitHub issues or discussions.
-
-Do not publish raw Shopify exports, bank statements, account numbers, payout references, customer details, supplier invoices, payment credentials, payroll, or confidential cash forecasts. Use synthetic transactions and fictitious IDs.
-
-For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone. Check the current implementation and applicable data-handling notes before testing with real business data. When uncertain, use synthetic data only.
 
 ## License
 
-Licensed under the **Apache License 2.0**.
+The documentation, scripts, and browser trial source files included in this repository are licensed under the **Apache License 2.0**. See the [LICENSE](./LICENSE) file for full license terms.
 
-This project may be used, modified, and distributed in accordance with the terms of the Apache License 2.0.
+*Scope Note:* The Apache License 2.0 covers the open repository assets only. The commercial Microsoft Excel workbook (`.xlsx`) distributed via Theseus Workshop is governed by the purchase and usage terms stated on its official product page.
 
-See the **LICENSE** file included with this repository for complete license information.
+---
+
+## Stay Connected with Theseus Workshop
+
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your cash flow planning clearer, smoother, and more rewarding.
