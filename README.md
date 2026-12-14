@@ -310,7 +310,7 @@ This toolkit is maintained and improved through practical use and user feedback.
 
 - **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit/issues/new/choose) *(include the workbook/tool version, affected workflow area, expected vs. actual result, and reproducible steps)*
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit/issues/new?template=bug-report.yml) *(include the workbook/tool version, affected workflow area, expected vs. actual result, and reproducible steps)*
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 *Privacy & Data Handling Notice: Share synthetic or adequately de-identified examples only when opening issues or discussions. Do not publish raw workbooks, Shopify exports, bank statements, account numbers, payout references, customer details, supplier invoices, payment credentials, payroll records, or confidential cash forecasts. For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone—check the current implementation before testing with real business data, and use synthetic data when uncertain.*
