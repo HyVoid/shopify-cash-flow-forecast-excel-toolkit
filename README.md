@@ -330,10 +330,10 @@ Theseus Workshop turns established business and operational logic into practical
 
 Explore related Theseus Workshop models that address adjacent stages of ecommerce profitability, landed cost, and cash planning:
 
-- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Reconcile multi-store Shopify sales exports against SKU-level COGS, allocated multi-currency OPEX, and bank statements for a trustworthy monthly P&L.
-- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Reconstruct true order-level profitability by reconciling sales, payouts, shipping costs, payment fees, and marketplace commissions across multi-channel ecommerce operations.
+- **[shopify-Financial-Reconciliation](https://github.com/HyVoid/shopify-Financial-Reconciliation)** — Reconcile multi-store Shopify sales exports against SKU-level COGS, allocated multi-currency OPEX, and bank statements for a trustworthy monthly P&L.
+- **[E-commerce-Profit-Margin](https://github.com/HyVoid/E-commerce-Profit-Margin)** — Reconstruct true order-level profitability by reconciling sales, payouts, shipping costs, payment fees, and marketplace commissions across multi-channel ecommerce operations.
 - **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — Reconcile PO-estimated landed costs against actual freight, duty, FX, and drayage charges while auditing retailer remittance deductions for wholesale and omnichannel expansion.
-- **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — Transform Amazon Seller Central SQP and Sellerboard exports into standardized executive weekly business reviews for multi-channel DTC brands.
+- **[Amazon-Business-Review](https://github.com/HyVoid/Amazon-Business-Review)** — Transform Amazon Seller Central SQP and Sellerboard exports into standardized executive weekly business reviews for multi-channel DTC brands.
 - **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Forecast rolling operational liquidity under changing business and financing assumptions outside of Shopify-specific payout workflows.
 
 ---
